@@ -46,7 +46,6 @@ desktop.ini
 
 # Logs and editor state
 *.log
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -60,3 +59,4 @@ test-results/
 
 # Reference repository
 tree-sitter/
+config.bat
