@@ -14,9 +14,8 @@
 <a href="https://github.com/muhammad-fiaz/tree-sitter.zig/actions/workflows/docs.yml"><img src="https://github.com/muhammad-fiaz/tree-sitter.zig/actions/workflows/docs.yml/badge.svg" alt="Docs"></a>
 <img src="https://img.shields.io/badge/platforms-linux%20%7C%20windows%20%7C%20macos-blue" alt="Supported Platforms">
 <a href="https://github.com/muhammad-fiaz/tree-sitter.zig/releases"><img src="https://img.shields.io/github/v/release/muhammad-fiaz/tree-sitter.zig?label=Latest%20Release" alt="Latest Release"></a>
-<a href="https://pay.muhammadfiaz.com"><img src="https://img.shields.io/badge/Sponsor-pay.muhammadfiaz.com-ff69b4?style=flat&logo=heart" alt="Sponsor"></a>
-<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/Sponsor-💖-pink?style=social&logo=github" alt="GitHub Sponsors"></a>
 <a href="https://hits.sh/muhammad-fiaz/tree-sitter.zig/"><img src="https://hits.sh/muhammad-fiaz/tree-sitter.zig.svg?label=Visitors&extraCount=0&color=green" alt="Repo Visitors"></a>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 <p><em>A fast, native Tree-sitter runtime built in Zig.</em></p>
 
@@ -59,7 +58,7 @@
 
 </details>
 
-**⭐️ If you love `tree-sitter.zig`, make sure to give it a star! ⭐️**
+** If you love `tree-sitter.zig`, make sure to give it a star! **
 
 ---
 
@@ -69,44 +68,44 @@
 - [Prerequisites](#prerequisites)
 - [Supported Platforms](#supported-platforms)
 - [Installation](#installation)
-  - [Method 1: Zig Fetch (Recommended)](#method-1-zig-fetch-recommended)
-  - [Method 2: Zig Fetch (Latest / in development)](#method-2-zig-fetch-latest--in-development)
-  - [Method 3: Manual build.zig.zon Configuration](#method-3-manual-buildzigzon-configuration)
-  - [Method 4: Local Source Checkout](#method-4-local-source-checkout)
-  - [Wire into build.zig](#wire-into-buildzig)
-  - [Prebuilt Library](#prebuilt-library)
+ - [Method 1: Zig Fetch (Recommended)](#method-1-zig-fetch-recommended)
+ - [Method 2: Zig Fetch (Latest / in development)](#method-2-zig-fetch-latest--in-development)
+ - [Method 3: Manual build.zig.zon Configuration](#method-3-manual-buildzigzon-configuration)
+ - [Method 4: Local Source Checkout](#method-4-local-source-checkout)
+ - [Wire into build.zig](#wire-into-buildzig)
+ - [Prebuilt Library](#prebuilt-library)
 - [Quick Start](#quick-start)
 - [Allocator Usage](#allocator-usage)
 - [Usage Examples](#usage-examples)
-  - [Basic Parsing](#basic-parsing)
-  - [Incremental Parsing](#incremental-parsing)
-  - [Changed Ranges](#changed-ranges)
-  - [Tree Walking](#tree-walking)
-  - [Tree Cursor](#tree-cursor)
-  - [Queries](#queries)
-  - [Predicates](#predicates)
-  - [Custom Input](#custom-input)
-  - [Reader Input](#reader-input)
-  - [Streaming Input](#streaming-input)
-  - [Error Recovery](#error-recovery)
-  - [Language Metadata](#language-metadata)
-  - [Debug Logging](#debug-logging)
+ - [Basic Parsing](#basic-parsing)
+ - [Incremental Parsing](#incremental-parsing)
+ - [Changed Ranges](#changed-ranges)
+ - [Tree Walking](#tree-walking)
+ - [Tree Cursor](#tree-cursor)
+ - [Queries](#queries)
+ - [Predicates](#predicates)
+ - [Custom Input](#custom-input)
+ - [Reader Input](#reader-input)
+ - [Streaming Input](#streaming-input)
+ - [Error Recovery](#error-recovery)
+ - [Language Metadata](#language-metadata)
+ - [Debug Logging](#debug-logging)
 - [Configuration](#configuration)
-  - [Parser Configuration](#parser-configuration)
+ - [Parser Configuration](#parser-configuration)
 - [Node API](#node-api)
 - [Cursor API](#cursor-api)
 - [Query API](#query-api)
 - [Performance \& Benchmarks](#performance--benchmarks)
-  - [Benchmark Results](#benchmark-results)
-  - [Summary](#summary)
-  - [Reproducing the Benchmark Results](#reproducing-the-benchmark-results)
-    - [Performance Notes](#performance-notes)
+ - [Benchmark Results](#benchmark-results)
+ - [Summary](#summary)
+ - [Reproducing the Benchmark Results](#reproducing-the-benchmark-results)
+ - [Performance Notes](#performance-notes)
 - [Building](#building)
-  - [Native Zig Grammars & Standalone Packages](#native-zig-grammars--standalone-packages)
-  - [Running Examples](#running-examples)
+ - [Native Zig Grammars & Standalone Packages](#native-zig-grammars--standalone-packages)
+ - [Running Examples](#running-examples)
 - [Documentation](#documentation)
-  - [Online Documentation](#online-documentation)
-  - [Generating Local Documentation](#generating-local-documentation)
+ - [Online Documentation](#online-documentation)
+ - [Generating Local Documentation](#generating-local-documentation)
 - [Contributing](#contributing)
 - [License](#license)
 - [Links](#links)
@@ -216,16 +215,16 @@ zig fetch --save git+https://github.com/muhammad-fiaz/tree-sitter.zig.git
 ```
 
 ### Method 3: Manual build.zig.zon Configuration
- 
+
 ```zig
 .dependencies = .{
-    .treesitter = .{
-        .url = "https://github.com/muhammad-fiaz/tree-sitter.zig/archive/refs/tags/0.0.3.tar.gz",
-        .hash = "...", // Run `zig fetch --save <url>` to generate the hash.
-    },
+ .treesitter = .{
+ .url = "https://github.com/muhammad-fiaz/tree-sitter.zig/archive/refs/tags/0.0.3.tar.gz",
+ .hash = "...", // Run `zig fetch --save <url>` to generate the hash.
+ },
 },
 ```
- 
+
 ### Method 4: Local Source Checkout
 
 ```bash
@@ -238,9 +237,9 @@ To use a local checkout from another project:
 
 ```zig
 .dependencies = .{
-    .treesitter = .{
-        .path = "../tree-sitter.zig",
-    },
+ .treesitter = .{
+ .path = "../tree-sitter.zig",
+ },
 },
 ```
 
@@ -248,8 +247,8 @@ To use a local checkout from another project:
 
 ```zig
 const treesitter_dep = b.dependency("treesitter", .{
-    .target = target,
-    .optimize = optimize,
+ .target = target,
+ .optimize = optimize,
 });
 exe.root_module.addImport("treesitter", treesitter_dep.module("treesitter"));
 ```
@@ -266,9 +265,9 @@ To vendor manually, download the `0.0.3` archive, extract it, and add its `src/t
 
 ```zig
 const treesitter_mod = b.createModule(.{
-    .root_source_file = b.path("vendor/tree-sitter.zig-0.0.3/src/treesitter.zig"),
-    .target = target,
-    .optimize = optimize,
+ .root_source_file = b.path("vendor/tree-sitter.zig-0.0.3/src/treesitter.zig"),
+ .target = target,
+ .optimize = optimize,
 });
 exe.root_module.addImport("treesitter", treesitter_mod);
 ```
@@ -280,19 +279,19 @@ const std = @import("std");
 const treesitter = @import("treesitter");
 
 pub fn main() !void {
-    var gpa_state = std.heap.DebugAllocator(.{}).init;
-    defer _ = gpa_state.deinit();
-    const allocator = gpa_state.allocator();
+ var gpa_state = std.heap.DebugAllocator(.{}).init;
+ defer _ = gpa_state.deinit();
+ const allocator = gpa_state.allocator();
 
-    var parser = treesitter.Parser.init(allocator);
-    defer parser.deinit();
-    try parser.setLanguage(my_language);
+ var parser = treesitter.Parser.init(allocator);
+ defer parser.deinit();
+ try parser.setLanguage(my_language);
 
-    var tree = try parser.parseString("1 + 2 * 3");
-    defer tree.deinit();
+ var tree = try parser.parseString("1 + 2 * 3");
+ defer tree.deinit();
 
-    const root = tree.rootNode();
-    std.debug.print("root: {s} [{d}, {d}]\n", .{ root.nodeType(), root.startByte(), root.endByte() });
+ const root = tree.rootNode();
+ std.debug.print("root: {s} [{d}, {d}]\n", .{ root.nodeType(), root.startByte(), root.endByte() });
 }
 ```
 
@@ -344,12 +343,12 @@ var old_tree = try parser.parseString("1 + 2");
 defer old_tree.deinit();
 
 const edit = treesitter.InputEdit{
-    .start_byte = 4,
-    .old_end_byte = 5,
-    .new_end_byte = 6,
-    .start_point = .{ .row = 0, .column = 4 },
-    .old_end_point = .{ .row = 0, .column = 5 },
-    .new_end_point = .{ .row = 0, .column = 6 },
+ .start_byte = 4,
+ .old_end_byte = 5,
+ .new_end_byte = 6,
+ .start_point = .{ .row = 0, .column = 4 },
+ .old_end_point = .{ .row = 0, .column = 5 },
+ .new_end_point = .{ .row = 0, .column = 6 },
 };
 var new_tree = try parser.parse(&old_tree, edit, "1 + 22");
 defer new_tree.deinit();
@@ -362,7 +361,7 @@ defer new_tree.deinit();
 const ranges = try old_tree.getChangedRanges(&new_tree);
 defer old_tree.freeChangedRanges(ranges);
 for (ranges) |r| {
-    std.debug.print("changed bytes [{d}, {d}]\n", .{ r.start_byte, r.end_byte });
+ std.debug.print("changed bytes [{d}, {d}]\n", .{ r.start_byte, r.end_byte });
 }
 ```
 
@@ -376,10 +375,10 @@ treesitter.applyEdit(&tree, edit);
 
 ```zig
 fn printNode(node: treesitter.Node, depth: usize) void {
-    for (0..depth) |_| std.debug.print("  ", .{});
-    std.debug.print("{s} [{d}, {d}]\n", .{ node.nodeType(), node.startByte(), node.endByte() });
-    var i: u32 = 0;
-    while (i < node.childCount()) : (i += 1) printNode(node.child(i).?, depth + 1);
+ for (0..depth) |_| std.debug.print(" ", .{});
+ std.debug.print("{s} [{d}, {d}]\n", .{ node.nodeType(), node.startByte(), node.endByte() });
+ var i: u32 = 0;
+ while (i < node.childCount()) : (i += 1) printNode(node.child(i).?, depth + 1);
 }
 ```
 
@@ -389,7 +388,7 @@ fn printNode(node: treesitter.Node, depth: usize) void {
 var cursor = tree.cursor();
 defer cursor.deinit();
 if (cursor.gotoFirstChild()) {
-    // cursor.currentNode(), cursor.depth(), cursor.currentFieldName()
+ // cursor.currentNode(), cursor.depth(), cursor.currentFieldName()
 }
 _ = cursor.gotoNextSibling();
 _ = cursor.gotoParent();
@@ -406,7 +405,7 @@ var cursor = parser.queryCursor();
 defer cursor.deinit();
 try cursor.execute(lang, query.patterns(), query.nodes(), query.captureNames(), &tree);
 while (cursor.nextMatch()) |m| {
-    for (m.captures) |cap| std.debug.print("@{s}: {s}\n", .{ cap.name, cap.node.text() });
+ for (m.captures) |cap| std.debug.print("@{s}: {s}\n", .{ cap.name, cap.node.text() });
 }
 ```
 
@@ -434,18 +433,18 @@ while (cursor.nextMatch()) |m| {
 
 ```zig
 const State = struct {
-    bytes: []const u8,
-    fn read(payload: ?*anyopaque, byte_index: u32, position: treesitter.Point, bytes_read: *u32) ?[*]const u8 {
-        _ = position;
-        const self: *@This() = @ptrCast(@alignCast(payload.?));
-        const i: usize = @as(usize, @intCast(byte_index));
-        if (i >= self.bytes.len) {
-            bytes_read.* = 0;
-            return null;
-        }
-        bytes_read.* = @as(u32, @intCast(self.bytes.len - i));
-        return self.bytes.ptr + i;
-    }
+ bytes: []const u8,
+ fn read(payload: ?*anyopaque, byte_index: u32, position: treesitter.Point, bytes_read: *u32) ?[*]const u8 {
+ _ = position;
+ const self: *@This() = @ptrCast(@alignCast(payload.?));
+ const i: usize = @as(usize, @intCast(byte_index));
+ if (i >= self.bytes.len) {
+ bytes_read.* = 0;
+ return null;
+ }
+ bytes_read.* = @as(u32, @intCast(self.bytes.len - i));
+ return self.bytes.ptr + i;
+ }
 };
 var state = State{ .bytes = "7 * 8" };
 const input = treesitter.Input{ .payload = &state, .read = State.read };
@@ -492,7 +491,7 @@ defer tree.deinit();
 ```zig
 const lang = my_language;
 std.debug.print("{s} abi={d} symbols={d}\n", .{
-    lang.metadata.name, lang.metadata.abi_version, lang.symbolCount(),
+ lang.metadata.name, lang.metadata.abi_version, lang.symbolCount(),
 });
 const plus = lang.symbolForName("+", false).?;
 const left = lang.fieldIdForName("left").?;
@@ -813,3 +812,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 >
 > Reference: https://github.com/tree-sitter/tree-sitter
 
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).

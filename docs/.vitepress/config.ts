@@ -184,8 +184,8 @@ gtag('config', '${GA_ID}');`,
       {
         text: "Support",
         items: [
-          { text: "💖 Sponsor", link: "https://github.com/sponsors/muhammad-fiaz" },
-          { text: "📦 Releases", link: `${REPO_URL}/releases` },
+          { text: " Sponsor", link: "https://github.com/sponsors/muhammad-fiaz" },
+          { text: " Releases", link: `${REPO_URL}/releases` },
         ],
       },
       { text: "GitHub", link: REPO_URL },
